@@ -1,0 +1,1 @@
+ALTER TABLE public.schedule_items ADD COLUMN comments text;

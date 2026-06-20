@@ -1,0 +1,20 @@
+# ORA Architecture and Interiors
+
+> Studio for breathable architecture and interiors in Kerala, India — villas, residences and commercial spaces designed for the tropical climate, with clients across Kerala and the Gulf.
+
+ORA Architecture and Interiors is based in Pandikkad, Malappuram, Kerala. The studio practices "Breathable Architecture": passively cooled, light-rich homes detailed for the Kerala climate, with a parallel interiors practice and a remote build portal for NRI clients.
+
+## Pages
+
+- [Home](/): Studio overview, ethos and recent work.
+- [About](/about): Studio philosophy, team and the Breathable Architecture approach.
+- [Portfolio](/portfolio): Selected villas, residences and interiors from 2023 onward.
+- [Services](/services): Architecture, interiors, turnkey and remote-build offerings.
+- [Tools](/tools): Construction cost calculator, plot analysis, design style finder, budget planner, AI assistant and remote build portal.
+- [Kerala House Designs](/kerala-house-designs): Guide to modern and luxury house designs for the Kerala climate.
+- [Careers](/careers): Open roles at the studio.
+- [Contact](/contact): Studio address, phone and enquiry form.
+
+## Optional
+
+- [Client Login](/client-login): Secure portal for existing ORA clients.
